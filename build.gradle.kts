@@ -62,6 +62,10 @@ dependencies {
         exclude("org.slf4j", "slf4j-api")
     }
     api("software.amazon.awssdk:auth:2.31.12")
+    // Support AWS IAM Identity Center credentials and their HTTP transport.
+    api("software.amazon.awssdk:sso:2.31.12")
+    api("software.amazon.awssdk:ssooidc:2.31.12")
+    api("software.amazon.awssdk:url-connection-client:2.31.12")
 
     // Kotlin dependencies
     compileOnly("org.jetbrains.kotlin:kotlin-stdlib")
